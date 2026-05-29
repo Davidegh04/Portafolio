@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1884 916" role="img" aria-labelledby="title desc">
+  <title id="title">Xinerg-IA landing page</title>
+  <desc id="desc">Dark blue Xinerg-IA landing page with gradient call to action and AI training headline.</desc>
+  <rect width="1884" height="916" fill="#071f62"/>
+  <rect width="1884" height="80" fill="#132f75"/>
+  <g transform="translate(322 23)">
+    <path d="M0 0h22l19 25L22 50H0l19-25L0 0Zm62 0h22L43 50H21L62 0Z" fill="#8f6cf2"/>
+    <path d="M0 50h22L84 0H62L0 50Z" fill="#42c6ee" opacity=".72"/>
+    <text x="56" y="34" fill="#fff" font-family="Arial, sans-serif" font-size="34" font-weight="800">Xinerg-</text>
+    <text x="180" y="34" fill="#8f6cf2" font-family="Arial, sans-serif" font-size="34" font-weight="800">IA</text>
+  </g>
+  <text x="758" y="44" fill="#dbe5ff" font-family="Arial, sans-serif" font-size="15" font-weight="700">Inicio</text>
+  <text x="827" y="44" fill="#dbe5ff" font-family="Arial, sans-serif" font-size="15" font-weight="700">Nosotros</text>
+  <text x="921" y="44" fill="#dbe5ff" font-family="Arial, sans-serif" font-size="15" font-weight="700">IntelIA</text>
+  <text x="995" y="44" fill="#dbe5ff" font-family="Arial, sans-serif" font-size="15" font-weight="700">Mis Primeras Alas</text>
+  <rect x="1340" y="12" width="198" height="55" rx="22" fill="url(#g)"/>
+  <text x="1374" y="45" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="800">Solicitar Reunión</text>
+  <rect y="80" width="1884" height="1" fill="#314987"/>
+  <rect x="322" y="208" width="324" height="30" rx="15" fill="#17377b" stroke="#355191"/>
+  <circle cx="343" cy="223" r="4" fill="#38c6f4"/>
+  <text x="354" y="227" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="800">FORMACIÓN EJECUTIVA + IA APLICADA</text>
+  <text x="322" y="330" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="900">Formación</text>
+  <text x="322" y="402" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="900">ejecutiva en</text>
+  <text x="322" y="475" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="900">Inteligencia</text>
+  <text x="322" y="547" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="900">Artificial</text>
+  <text x="640" y="547" fill="#42c6ee" font-family="Arial, sans-serif" font-size="72" font-weight="900">para</text>
+  <text x="322" y="620" fill="#8f6cf2" font-family="Arial, sans-serif" font-size="72" font-weight="900">todos</text>
+  <text x="322" y="684" fill="#c7d4f4" font-family="Arial, sans-serif" font-size="22">Impulsamos la adopción estratégica y la transformación real</text>
+  <text x="322" y="716" fill="#c7d4f4" font-family="Arial, sans-serif" font-size="22">de las organizaciones mediante capacitación de alto nivel y</text>
+  <text x="322" y="748" fill="#c7d4f4" font-family="Arial, sans-serif" font-size="22">soluciones de IA escalables con impacto real en el negocio.</text>
+  <rect x="322" y="807" width="328" height="64" rx="25" fill="url(#g)"/>
+  <text x="362" y="846" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="800">Solicitar reunión estratégica</text>
+  <path d="M1026 313h120c42 0 64 30 82 66l44 80-96 0-64-108h-86Zm447 0h-104c-42 0-64 30-82 66l-44 80h88l76-108h66ZM1026 764h120c42 0 64-30 82-66l44-80h-96l-64 108h-86Zm447 0h-104c-42 0-64-30-82-66l-44-80h88l76 108h66Z" fill="none" stroke="#42c6ee" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop stop-color="#38c6f4"/>
+      <stop offset="1" stop-color="#9b5cf6"/>
+    </linearGradient>
+  </defs>
+</svg>

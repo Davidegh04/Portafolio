@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio de David Eduardo Giraldo Hernández, desarrollador y consultor de IA con experiencia en AR, frontend, apps mobile, automatización, integraciones y sistemas eléctricos."
+    />
+    <title>David Eduardo Giraldo Hernández | Developer Portfolio</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/hero-engineering.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="David Eduardo Giraldo Hernández">
+        <span class="brand-mark">DE</span>
+        <span class="brand-name">David Eduardo</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="#work" data-i18n="nav.work">Proyectos</a>
+        <a href="#experience" data-i18n="nav.experience">Experiencia</a>
+        <a href="#publications" data-i18n="nav.publications">Publicaciones</a>
+        <a href="#skills" data-i18n="nav.skills">Stack</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header-controls">
+        <button class="theme-button" type="button" aria-label="Cambiar tema" data-theme-toggle>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" />
+          </svg>
+        </button>
+        <div class="language-switch" aria-label="Language selector">
+          <button class="lang-button is-active" type="button" data-lang="es">ES</button>
+          <button class="lang-button" type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-media"
+          src="assets/hero-engineering.png"
+          alt="Engineering workstation with code, AR interfaces, circuits and automation references"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="hero.eyebrow">
+            AR, frontend, consultoría IA y sistemas eléctricos
+          </p>
+          <h1 id="hero-title" data-i18n="hero.title">
+            David Eduardo Giraldo Hernández
+          </h1>
+          <p class="hero-copy" data-i18n="hero.copy">
+            Desarrollador e ingeniero enfocado en construir experiencias
+            interactivas, herramientas internas y sistemas conectados que unen
+            software, datos y procesos técnicos.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work" data-i18n="hero.ctaPrimary">Ver proyectos</a>
+            <a class="button secondary" href="mailto:davideduardogiraldo@gmail.com" data-i18n="hero.ctaSecondary">
+              Contactar
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-section" aria-label="Profile summary">
+        <div class="section-grid">
+          <div>
+            <p class="section-kicker" data-i18n="profile.kicker">Perfil</p>
+            <h2 data-i18n="profile.title">Ingeniería aplicada al producto digital</h2>
+          </div>
+          <p class="lead" data-i18n="profile.body">
+            Combino desarrollo frontend, apps mobile, AR, gameplay, automatización,
+            consultoría de IA y análisis de sistemas eléctricos. He trabajado en
+            productos web, integraciones, simulaciones en MATLAB/Simulink y
+            herramientas internas para mejorar procesos de equipos técnicos.
+          </p>
+        </div>
+      </section>
+
+      <section class="section metrics-band" aria-label="Highlights">
+        <article class="metric">
+          <strong>AR</strong>
+          <span data-i18n="metrics.ar">Experiencias inmersivas y gameplay</span>
+        </article>
+        <article class="metric">
+          <strong>IA / Mobile</strong>
+          <span data-i18n="metrics.firebase">Apps mobile, integraciones y consultoría IA</span>
+        </article>
+        <article class="metric">
+          <strong>MATLAB</strong>
+          <span data-i18n="metrics.matlab">Modelos promediados y simulación</span>
+        </article>
+        <article class="metric">
+          <strong>Web</strong>
+          <span data-i18n="metrics.web">Frontend, landing pages y herramientas</span>
+        </article>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="work.kicker">Trabajo seleccionado</p>
+          <h2 id="work-title" data-i18n="work.title">Proyectos con impacto técnico y de negocio</h2>
+        </div>
+
+        <div class="project-carousel" aria-label="Carrusel de proyectos">
+          <button class="carousel-button prev" type="button" data-carousel-prev aria-label="Proyecto anterior">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+
+          <div class="project-viewport">
+            <div class="project-grid" data-project-track>
+          <article class="project-card">
+            <a class="project-image" href="https://imx3.art/" target="_blank" rel="noreferrer" aria-label="Abrir sitio de IMX3">
+              <img src="assets/screenshots/imx3.png" alt="Captura del sitio web de IMX3" />
+            </a>
+            <div class="project-meta">
+              <span>IMX3</span>
+              <span>AR / Gameplay / Tools</span>
+            </div>
+            <h3 data-i18n="projects.imx.title">Experiencias interactivas y herramientas internas</h3>
+            <p data-i18n="projects.imx.body">
+              Desarrollo de experiencias de realidad aumentada, mecánicas de
+              gameplay y herramientas para automatizar procesos internos de
+              producción y operación.
+            </p>
+            <a class="project-link" href="https://imx3.art/" target="_blank" rel="noreferrer" data-i18n="project.visit">Ver sitio</a>
+            <ul class="tag-list" aria-label="IMX technologies">
+              <li>Unity</li>
+              <li>AR</li>
+              <li>C#</li>
+              <li>Tools</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <a class="project-image" href="https://odontoimagen.com.co/" target="_blank" rel="noreferrer" aria-label="Abrir sitio de Odontoimagen">
+              <img src="assets/Odonto.png" alt="Logo de Odontoimagen" />
+            </a>
+            <div class="project-meta">
+              <span>Odontoimagen</span>
+              <span>Firebase / Flutter</span>
+            </div>
+            <h3 data-i18n="projects.odonto.title">Migración de datos y app conectada</h3>
+            <p data-i18n="projects.odonto.body">
+              Estabilización y migración de datos en Firebase, scripts de
+              backup/restore, remapeo de usuarios por UID y app Flutter integrada
+              con Firebase, Cloud Functions y SIIGO.
+            </p>
+            <a class="project-link" href="https://odontoimagen.com.co/" target="_blank" rel="noreferrer" data-i18n="project.visit">Ver sitio</a>
+            <ul class="tag-list" aria-label="Odontoimagen technologies">
+              <li>Flutter</li>
+              <li>Firebase</li>
+              <li>Cloud Functions</li>
+              <li>SIIGO</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="assets/CIP.png" alt="Pantalla de acceso de usuarios SSDA" />
+            </div>
+            <div class="project-meta">
+              <span>CIP</span>
+              <span>Frontend</span>
+            </div>
+            <h3 data-i18n="projects.cip.title">Sistema de norma archivística de Bogotá</h3>
+            <p data-i18n="projects.cip.body">
+              Desarrollo frontend para el sistema de gestión de la norma
+              archivística de Bogotá, con foco en interfaces claras para flujos
+              institucionales.
+            </p>
+            <ul class="tag-list" aria-label="CIP technologies">
+              <li>Frontend</li>
+              <li>UI</li>
+              <li>React</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <a class="project-image" href="https://rymel.com.co/" target="_blank" rel="noreferrer" aria-label="Abrir sitio de Rymel">
+              <img src="assets/Matlab.png" alt="Simulación en MATLAB para modelos promediados" />
+            </a>
+            <div class="project-meta">
+              <span>Rymel</span>
+              <span>Simulación</span>
+            </div>
+            <h3 data-i18n="projects.rymel.title">Modelos promediados en MATLAB/Simulink</h3>
+            <p data-i18n="projects.rymel.body">
+              Desarrollo de modelos promediados y simulaciones para análisis de
+              sistemas electrónicos y eléctricos, conectando investigación,
+              validación y aplicación industrial.
+            </p>
+            <a class="project-link" href="https://rymel.com.co/" target="_blank" rel="noreferrer" data-i18n="project.visit">Ver sitio</a>
+            <ul class="tag-list" aria-label="Rymel technologies">
+              <li>MATLAB</li>
+              <li>Simulink</li>
+              <li data-i18n="tag.power">Electrónica de potencia</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <a class="project-image" href="https://xinerg-ia.co" target="_blank" rel="noreferrer" aria-label="Abrir sitio de Xinerg-ia">
+              <img src="assets/screenshots/xinergia.png" alt="Captura del sitio web de Xinerg-IA" />
+            </a>
+            <div class="project-meta">
+              <span>Xinerg-ia</span>
+              <span>Landing</span>
+            </div>
+            <h3 data-i18n="projects.xinergia.title">Landing web xinerg-ia.co</h3>
+            <p data-i18n="projects.xinergia.body">
+              Diseño e implementación de una landing web enfocada en comunicar la
+              propuesta de valor de la marca con una presencia digital clara.
+            </p>
+            <a class="project-link" href="https://xinerg-ia.co" target="_blank" rel="noreferrer" data-i18n="project.visit">Ver sitio</a>
+            <ul class="tag-list" aria-label="Xinerg-ia technologies">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>UX</li>
+            </ul>
+          </article>
+            </div>
+          </div>
+
+          <button class="carousel-button next" type="button" data-carousel-next aria-label="Proyecto siguiente">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="experience.kicker">Experiencia</p>
+          <h2 id="experience-title" data-i18n="experience.title">Trayectoria profesional</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">2025</div>
+            <div class="timeline-content">
+              <h3 data-i18n="experience.imx.role">Desarrollador Frontend / AR</h3>
+              <p class="company">IMX</p>
+              <p data-i18n="experience.imx.body">
+                Desarrollo de experiencias AR, gameplay y herramientas internas
+                para automatizar tareas y mejorar flujos de producción.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">2025</div>
+            <div class="timeline-content">
+              <h3 data-i18n="experience.odonto.role">Desarrollador Flutter / Firebase</h3>
+              <p class="company">Odontoimagen</p>
+              <p data-i18n="experience.odonto.body">
+                Migración, estabilización y respaldo de datos; remapeo de
+                usuarios por UID e integraciones con Cloud Functions y SIIGO.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">2025</div>
+            <div class="timeline-content">
+              <h3 data-i18n="experience.xinergia.role">Web Developer</h3>
+              <p class="company">Xinerg-ia</p>
+              <p data-i18n="experience.xinergia.body">
+                Diseño e implementación de la landing corporativa xinerg-ia.co.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">2023</div>
+            <div class="timeline-content">
+              <h3 data-i18n="experience.cip.role">Desarrollador Frontend</h3>
+              <p class="company">CIP</p>
+              <p data-i18n="experience.cip.body">
+                Construcción del frontend del sistema de norma archivística de
+                Bogotá.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">2023</div>
+            <div class="timeline-content">
+              <h3 data-i18n="experience.rymel.role">Ingeniero de simulación</h3>
+              <p class="company">Rymel S.A.S</p>
+              <p data-i18n="experience.rymel.body">
+                Modelado promediado y simulaciones en MATLAB/Simulink para
+                sistemas de electrónica de potencia.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="skills.kicker">Stack</p>
+          <h2 id="skills-title" data-i18n="skills.title">Herramientas y dominios</h2>
+        </div>
+
+        <div class="skill-columns">
+          <div>
+            <h3 data-i18n="skills.software.title">Software</h3>
+            <ul class="skill-list">
+              <li><img src="assets/javascript.svg" alt="" /><span>JavaScript</span></li>
+              <li><img src="assets/typescript.svg" alt="" /><span>TypeScript</span></li>
+              <li><img src="assets/react.svg" alt="" /><span>React</span></li>
+              <li><img src="assets/angular.svg" alt="" /><span>Angular</span></li>
+              <li><img src="assets/threejs.svg" alt="" /><span>Three.js</span></li>
+              <li><img src="assets/flutter.svg" alt="" /><span>Flutter / Dart</span></li>
+              <li><img src="assets/unity.svg" alt="" /><span>Unity / C#</span></li>
+              <li><img src="assets/python.svg" alt="" /><span data-i18n="skills.python">Scripting con Python</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="skills.cloud.title">Datos, IA e integraciones</h3>
+            <ul class="skill-list">
+              <li><img src="assets/chatgpt.svg" alt="" /><span>ChatGPT</span></li>
+              <li><img src="assets/claude.svg" alt="" /><span>Claude</span></li>
+              <li><img src="assets/firebase.svg" alt="" /><span>Firebase</span></li>
+              <li><img src="assets/googlecloud.svg" alt="" /><span>Cloud Functions</span></li>
+              <li><span class="stack-mark">BR</span><span data-i18n="skills.backup">Backup / restore</span></li>
+              <li><span class="stack-mark">SG</span><span data-i18n="skills.siigo">Integraciones SIIGO</span></li>
+              <li><span class="stack-mark">UID</span><span data-i18n="skills.uid">Mapeo de datos por UID</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="skills.engineering.title">Ingeniería</h3>
+            <ul class="skill-list">
+              <li><img src="assets/matlab.svg" alt="" /><span>MATLAB / Simulink</span></li>
+              <li><span class="stack-mark">PE</span><span data-i18n="skills.power">Electrónica de potencia</span></li>
+              <li><span class="stack-mark">CS</span><span data-i18n="skills.control">Sistemas de control</span></li>
+              <li><span class="stack-mark">AR</span><span data-i18n="skills.arflows">Flujos de trabajo AR</span></li>
+              <li><span class="stack-mark">DOC</span><span data-i18n="skills.docs">Documentación técnica</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section education-section" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="education.kicker">Formación</p>
+          <h2 id="education-title" data-i18n="education.title">Base académica</h2>
+        </div>
+
+        <div class="education-list">
+          <article class="education-pill">
+            <span class="education-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5Zm-6 8.5 6 3 6-3V17c0 1.7-2.7 3-6 3s-6-1.3-6-3v-5.5Z"/></svg>
+            </span>
+            <h3 data-i18n="education.master.title">M.Sc. en Automatización Industrial</h3>
+            <p data-i18n="education.master.body">Universidad Nacional de Colombia. Graduado.</p>
+          </article>
+          <article class="education-pill">
+            <span class="education-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M13 2 4 13h7l-1 9 10-13h-7l1-7Z"/></svg>
+            </span>
+            <h3 data-i18n="education.electronic.title">Ingeniero Electrónico</h3>
+            <p data-i18n="education.electronic.body">Universidad Nacional de Colombia.</p>
+          </article>
+          <article class="education-pill">
+            <span class="education-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16v6H4V4Zm2 8h4v8H6v-8Zm8 0h4v8h-4v-8Z"/></svg>
+            </span>
+            <h3 data-i18n="education.electrical.title">Ingeniero Electricista</h3>
+            <p data-i18n="education.electrical.body">Universidad Nacional de Colombia.</p>
+          </article>
+          <article class="education-pill">
+            <span class="education-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h10a4 4 0 0 1 4 4v10H8a4 4 0 0 1-4-4V5Zm13 0h3v14h-3V5Z"/></svg>
+            </span>
+            <h3 data-i18n="education.languages.title">Idiomas</h3>
+            <p data-i18n="education.languages.body">Español nativo e inglés B1.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section publications-section" id="publications" aria-labelledby="publications-title">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="publications.kicker">Publicaciones</p>
+          <h2 id="publications-title" data-i18n="publications.title">Investigación aplicada en electrónica de potencia</h2>
+          <p class="section-copy" data-i18n="publications.body">
+            Artículos y ponencias centradas en modelado no lineal, mapas discretos,
+            simulación rápida y convertidores Flyback.
+          </p>
+        </div>
+
+        <div class="publication-grid">
+          <article class="publication-card">
+            <div class="publication-meta">
+              <span>MDPI Energies</span>
+              <span>2025</span>
+            </div>
+            <h3>Large-Signal Nonlinear Average Model for a Voltage-Controlled Flyback Converter</h3>
+            <p data-i18n="publications.mdpi.body">
+              Modelo promedio no lineal para capturar transitorios y reducir carga computacional en convertidores Flyback controlados por voltaje.
+            </p>
+            <a href="https://www.mdpi.com/1996-1073/18/3/451" target="_blank" rel="noreferrer" data-i18n="publications.link">Ver artículo</a>
+          </article>
+
+          <article class="publication-card">
+            <div class="publication-meta">
+              <span>IJEETC</span>
+              <span>2025</span>
+            </div>
+            <h3>Development of a Discrete-Time Map for Nonlinear Analysis of Flyback Converter</h3>
+            <p data-i18n="publications.ijeetc.body">
+              Mapa discreto derivado del modelo promedio no lineal para analizar modos CCM/DCM y acelerar simulaciones.
+            </p>
+            <a href="https://www.ijeetc.com/vol14/IJEETC-V14N2-94.pdf" target="_blank" rel="noreferrer" data-i18n="publications.link">Ver artículo</a>
+          </article>
+
+          <article class="publication-card">
+            <div class="publication-meta">
+              <span>IEEE ICECET</span>
+              <span>2024</span>
+            </div>
+            <h3>A Novel Nonlinear Averaged Model for a Flyback Converter with Peak Current Mode Control</h3>
+            <p data-i18n="publications.ieee.body">
+              Ponencia sobre modelado promedio no lineal para convertidores Flyback con control por corriente pico.
+            </p>
+            <a href="https://ieeexplore.ieee.org/document/10698133" target="_blank" rel="noreferrer" data-i18n="publications.link">Ver artículo</a>
+          </article>
+
+          <article class="publication-card">
+            <div class="publication-meta">
+              <span>IEEE CCAC</span>
+              <span>2023</span>
+            </div>
+            <h3>Modeling and Control Design of a Fast Capacitor Charger Using a Power Converter</h3>
+            <p data-i18n="publications.ccac.body">
+              Modelado y diseño de control para un cargador rápido de capacitores basado en convertidor de potencia.
+            </p>
+            <a href="https://ieeexplore.ieee.org/document/10333587" target="_blank" rel="noreferrer" data-i18n="publications.link">Ver artículo</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <p class="section-kicker" data-i18n="contact.kicker">Contacto</p>
+          <h2 id="contact-title" data-i18n="contact.title">Construyamos algo técnico, estable y usable</h2>
+          <p data-i18n="contact.body">
+            Estoy abierto a proyectos donde pueda aportar desde desarrollo,
+            consultoría IA, automatización, integraciones o experiencias interactivas.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:davideduardogiraldo@gmail.com">
+            davideduardogiraldo@gmail.com
+          </a>
+          <a
+            class="button secondary"
+            href="https://www.linkedin.com/in/david-eduardo-giraldo-hern%C3%A1ndez-aa11961a6"
+            target="_blank"
+            rel="noreferrer"
+            data-i18n="contact.linkedin"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>David Eduardo Giraldo Hernández</span>
+      <span data-i18n="footer.location">Manizales, Colombia</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

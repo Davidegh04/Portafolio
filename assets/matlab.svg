@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">MATLAB</title>
+  <rect width="64" height="64" rx="12" fill="#101112"/>
+  <path d="M8 46 24 18l11 19 8-21 13 30H8Z" fill="#f28c28"/>
+  <path d="M24 18 35 37 8 46l16-28Z" fill="#4aa3df"/>
+  <path d="M35 37 43 16l13 30-21-9Z" fill="#d9531e"/>
+  <path d="M8 46 35 37l21 9H8Z" fill="#f9c15d"/>
+</svg>

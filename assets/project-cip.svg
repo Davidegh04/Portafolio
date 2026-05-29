@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1562 852" role="img" aria-labelledby="title desc">
+  <title id="title">SSDA login screen</title>
+  <desc id="desc">Login interface inspired by the Bogota SSDA access system.</desc>
+  <rect width="1562" height="852" fill="#f4f5f7"/>
+  <rect width="280" height="101" fill="#d72f36"/>
+  <text x="128" y="62" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="700">BOGOTÁ</text>
+  <rect y="101" width="1562" height="1" fill="#d9dce2"/>
+  <text x="1114" y="56" fill="#dc2626" font-family="Arial, sans-serif" font-size="18" font-weight="700">Hola!</text>
+  <circle cx="1216" cy="49" r="21" fill="#fff" stroke="#d9dce2"/>
+  <path d="M1208 51c0-4 3-8 8-8s8 4 8 8M1205 64c4-6 18-6 22 0" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+  <rect x="526" y="210" width="512" height="538" rx="18" fill="#fff" stroke="#dce0e7"/>
+  <g transform="translate(682 250)">
+    <rect x="0" y="4" width="45" height="56" rx="4" fill="#f8fafc" stroke="#111827"/>
+    <text x="66" y="47" fill="#d72f36" font-family="Arial, sans-serif" font-size="32" font-weight="800">BOGOTÁ</text>
+  </g>
+  <text x="642" y="379" fill="#273142" font-family="Arial, sans-serif" font-size="25" font-weight="700">Acceso de usuarios SSDA</text>
+  <text x="556" y="430" fill="#7b8494" font-family="Arial, sans-serif" font-size="14">Correo personal</text>
+  <rect x="556" y="440" width="450" height="50" rx="12" fill="#fff" stroke="#dce0e7" stroke-width="2"/>
+  <text x="578" y="471" fill="#a4adbd" font-family="Arial, sans-serif" font-size="15">Ingrese correo personal</text>
+  <text x="556" y="526" fill="#7b8494" font-family="Arial, sans-serif" font-size="14">Contraseña</text>
+  <rect x="556" y="536" width="450" height="50" rx="12" fill="#fff" stroke="#dce0e7" stroke-width="2"/>
+  <text x="578" y="567" fill="#a4adbd" font-family="Arial, sans-serif" font-size="15">Ingrese Contraseña</text>
+  <rect x="556" y="609" width="20" height="20" rx="3" fill="#444"/>
+  <text x="586" y="621" fill="#6b7280" font-family="Arial, sans-serif" font-size="15">Acepto términos, condiciones y la Política de Tratamiento de</text>
+  <text x="586" y="640" fill="#dc2626" font-family="Arial, sans-serif" font-size="15">Datos Personales y las Políticas y lineamientos sectoriales.</text>
+  <rect x="556" y="668" width="450" height="50" rx="25" fill="#ffb74d" stroke="#fb8c00"/>
+  <text x="727" y="700" fill="#111" font-family="Arial, sans-serif" font-size="17" font-weight="700">Iniciar sesión</text>
+</svg>

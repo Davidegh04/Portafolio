@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">MATLAB Simulink electrical simulation visual</title>
+  <desc id="desc">Electrical transformer, averaged model blocks, and simulation signal curves.</desc>
+  <rect width="720" height="420" fill="#101112"/>
+  <rect x="68" y="84" width="168" height="216" rx="14" fill="#171a1c" stroke="#2d3336"/>
+  <path d="M113 300V148M152 300V126M191 300V148" stroke="#c5c0b5" stroke-width="10" stroke-linecap="round"/>
+  <path d="M100 148h104M100 186h104M100 224h104" stroke="#d8963c" stroke-width="6" stroke-linecap="round"/>
+  <rect x="304" y="82" width="104" height="74" rx="12" fill="#171a1c" stroke="#39c5cf"/>
+  <rect x="484" y="82" width="104" height="74" rx="12" fill="#171a1c" stroke="#39c5cf"/>
+  <rect x="394" y="236" width="104" height="74" rx="12" fill="#171a1c" stroke="#39c5cf"/>
+  <path d="M408 119h76M536 156v80M446 236v-80" stroke="#39c5cf" stroke-width="5" stroke-linecap="round"/>
+  <path d="M296 320c41-80 82 80 123 0s82 80 123 0 82 80 123 0" fill="none" stroke="#d8963c" stroke-width="6" stroke-linecap="round"/>
+</svg>
